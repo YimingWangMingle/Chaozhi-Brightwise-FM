@@ -23,8 +23,26 @@ case "${1:-all}" in
         run_training train --config "$CODE/configs/stage2.yaml" --max-steps 3 --output "$out/smoke-stage2" \
             --warm-start "$out/smoke-stage1/checkpoint.pt"
         if [ "${1:-all}" = synthetic ]; then exit 0; fi ;;
+    recovery)
+        run_training train --config "$CODE/configs/stage1.yaml" --max-steps 1 \
+            --resume "$out/smoke-stage1/checkpoint.pt" --output "$out/smoke-resume"
+        run_training train --config "$CODE/configs/stage1-ext.yaml" --max-steps 1 \
+            --warm-start "$out/smoke-resume/checkpoint.pt" --output "$out/smoke-stage1-ext"
+        "$PY" - "$out" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+root = Path(sys.argv[1])
+for sub, end in (("smoke-resume", 4), ("smoke-stage1-ext", 20241)):
+    stats = json.loads((root/sub/"run.json").read_text())
+    if stats["steps"] != end or stats["steps_this_run"] != 1 or stats["parameters"] != 92995872:
+        raise RuntimeError((sub, stats))
+print("RECOVERY_COMPLETE")
+PY
+        exit 0 ;;
     mixed) ;;
-    *) echo "Usage: bash smoke.sh [all|synthetic|mixed]" >&2; exit 2 ;;
+    *) echo "Usage: bash smoke.sh [all|synthetic|mixed|recovery]" >&2; exit 2 ;;
 esac
 "$PY" "$CODE/brightwise/prepare.py" --check
 for stage in 3 4; do

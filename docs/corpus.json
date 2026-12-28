@@ -1,0 +1,293 @@
+{
+  "additions": {
+    "322": {
+      "ethylene_CO": {
+        "channels": 16,
+        "holdout_steps": 42083,
+        "train_steps": 378743
+      },
+      "ethylene_methane": {
+        "channels": 16,
+        "holdout_steps": 41785,
+        "train_steps": 376065
+      }
+    },
+    "374": {
+      "channels": 26,
+      "holdout_steps": 4032,
+      "train_steps": 15703
+    },
+    "447": {
+      "channels": 7,
+      "holdout_cycles": 221,
+      "steps_per_cycle": 6000,
+      "train_cycles": 1984
+    },
+    "849": {
+      "channels": 8,
+      "holdout_steps": 4032,
+      "train_steps": 48384
+    }
+  },
+  "files": {
+    "covariates/asos_temperature_mos/train-00000.parquet": {
+      "rows": 65,
+      "sha256": "207c48e4ec1be342f83f401ff7c7b898eaddfdadadba8aafc41dce3a957a6a22"
+    },
+    "covariates/battery_drive_cycles/train-00000.parquet": {
+      "rows": 24,
+      "sha256": "52ddb96f0cf890c80a559165994cd48068540901fc3f0dfa363e2fad1a2717f9"
+    },
+    "covariates/bts_airport_schedule/train-00000.parquet": {
+      "rows": 341,
+      "sha256": "d82cd776df80babc557ebe5e4f8b3f080b2f684c951ef96dc0d35a17288629ca"
+    },
+    "covariates/city_load_weather_forecast/train-00000.parquet": {
+      "rows": 73,
+      "sha256": "5d11caffafd223fb5e54feaf3e6a691b1e752a6351fbffbef2ee7e808913efc2"
+    },
+    "covariates/cpc_monthly_outlook/train-00000.parquet": {
+      "rows": 369,
+      "sha256": "ca0eaa256216766cdefee35a8d8d98c8a040d5556530f3ac7d0ca32ea619e8cc"
+    },
+    "covariates/dk_wind_solar_dayahead/train-00000.parquet": {
+      "rows": 6,
+      "sha256": "0e10b39f2c52c7176e067897c2854928c2053455df4a1ee14779cb71ff8c75ae"
+    },
+    "covariates/eia930_ba_load_weather/train-00000.parquet": {
+      "rows": 160,
+      "sha256": "30a991885ae9131569574a08afe16617550f10b9687c98760ac687973e5fe298"
+    },
+    "covariates/eia930_ba_solar_weather/train-00000.parquet": {
+      "rows": 99,
+      "sha256": "7503ca8a01d84fd205688b91639b8a75595fb0ccd064f62fd267d0e5a0a25777"
+    },
+    "covariates/eia930_ba_wind_weather/train-00000.parquet": {
+      "rows": 76,
+      "sha256": "8d7df8feacb89e4ff3c07d81117c4beec1aa550581a33b0fc16d8a27145cbebd"
+    },
+    "covariates/eia930_demand_da/train-00000.parquet": {
+      "rows": 138,
+      "sha256": "4d952ba57af8cff5e39c825873c65b1318c126444c1b4fb271c3551ac9f2b9f6"
+    },
+    "covariates/eia930_subregion_load_weather/train-00000.parquet": {
+      "rows": 197,
+      "sha256": "a7850fad84aba8e3af2470c09b7960aabd4ac18996e350bc01c55e87028d23bf"
+    },
+    "covariates/fi_rail_timetable/train-00000.parquet": {
+      "rows": 285,
+      "sha256": "8d60d2d224abe0efe19cc31f43b428edac3dcc6ce20c6e6b4120864ec4eae1df"
+    },
+    "covariates/gb_gsp_solar_nwp/train-00000.parquet": {
+      "rows": 48,
+      "sha256": "2a8dc737ac8dd5d4b262b511594bea8643eb188d0e2d454fa5ad083c2180f4d7"
+    },
+    "covariates/hotel_bookings_otb64/train-00000.parquet": {
+      "rows": 9,
+      "sha256": "815ee2fa2a5792da3b133d9ebe53c0666fca769cde9b3595eef4e2414bf363de"
+    },
+    "covariates/london_dtou_tariff/train-00000.parquet": {
+      "rows": 400,
+      "sha256": "844297d3ebcf25cdd862bf4cf46f5580e94326a6c56afdf228d95c78cea27600"
+    },
+    "covariates/mbta_planned_disruptions/train-00000.parquet": {
+      "rows": 71,
+      "sha256": "a71f277739ea4a222012757a1ed9fc4e467a62521591b050464b349ac9c1fb91"
+    },
+    "covariates/nist_nzertf_house/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "bed00065aa674452b6952f187968ad9f9b60bf80e8964bdc6589436c17a3beb1"
+    },
+    "covariates/noaa_tide_predictions/train-00000.parquet": {
+      "rows": 50,
+      "sha256": "258e69ac3e225fcd8ab4123068e966fbcafae0f423559ddb35d695f9c077f616"
+    },
+    "covariates/nwm_streamflow_forecast/train-00000.parquet": {
+      "rows": 38,
+      "sha256": "4fc3e376c0c3fca4f88038d01c7ce98c3f66af716cd8cd22fb4008e0ef64fcc7"
+    },
+    "covariates/nz_node_price_schedule/train-00000.parquet": {
+      "rows": 245,
+      "sha256": "bda744d3ff08de6fb78bacf68acd47b40772f4fcddb32beec7c73256ae80cf4c"
+    },
+    "covariates/panasonic_battery_drive_cycles/train-00000.parquet": {
+      "rows": 20,
+      "sha256": "7f6d63eba1f1ce784f395c3d4a26d8219e81765f22592675dc41055ae449117d"
+    },
+    "covariates/pvdaq_site_solar_weather/train-00000.parquet": {
+      "rows": 7,
+      "sha256": "d98dcc1419042911d52bb2f593ee5c05bb4350fe9085ee1d70f37926d767764a"
+    },
+    "covariates/rfc_river_forecasts/train-00000.parquet": {
+      "rows": 2,
+      "sha256": "cacab79569f550e8d41cfb36d2616f0fc3811fab1bdba05343bcb2e567090451"
+    },
+    "covariates/stofs_water_level_forecast/train-00000.parquet": {
+      "rows": 50,
+      "sha256": "5b07884a451f2838e8d2f68be88c108b17f7a35a821febca772a58e40fbf36c1"
+    },
+    "covariates/surfrad_solar_hrrr/train-00000.parquet": {
+      "rows": 14,
+      "sha256": "a89a476b87632ec49e13204c63706a261679cdededc6353ccbf3299a59614c72"
+    },
+    "covariates/swpc_f107_45day/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "d03e223b534196d6f0ba4c77ad53994c61e4c625b19deb8477373b79a7d3b907"
+    },
+    "covariates/swpc_kp_forecast/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "ef44ebb36c4f779f195405fcab8a37bf1590df6d267e7af81bd342af324b30cf"
+    },
+    "covariates/tennessee_eastman_setpoints/train-00000.parquet": {
+      "rows": 400,
+      "sha256": "6e3f8a43f43e00287f673b0b7b3fab0e10971aaa0751bef4d668148354ba33e6"
+    },
+    "covariates/us_ba_load_mos/train-00000.parquet": {
+      "rows": 50,
+      "sha256": "d99dc1c5ce5544d8121c5d1e0294c090df1c750caa80c54eda8d97874f1bfb96"
+    },
+    "holdout/uci-appliances/validation-00000.parquet": {
+      "rows": 1,
+      "sha256": "d2fec634a7fe272268bdb7b1af4efa8b2d432f937221f620cf207069d84df3ae"
+    },
+    "holdout/uci-gas-10hz/validation-00000.parquet": {
+      "rows": 2,
+      "sha256": "6a5521d0cf9b3ea3d104c1bc892572e34ef0278aae0d680386fd0cdf7fda677b"
+    },
+    "holdout/uci-hydraulics-100hz/validation-00000.parquet": {
+      "rows": 221,
+      "sha256": "bc2193fd86e6820801fb8eb7501c492b074de9144cfb92dba55d81bdbea9d371"
+    },
+    "holdout/uci-tetouan/validation-00000.parquet": {
+      "rows": 1,
+      "sha256": "e9027bcda597fa08067a0948414e9d2767d86e187ba931a87786ba0be51266fe"
+    },
+    "univariate/australian-electricity-demand/train-00000.parquet": {
+      "rows": 69,
+      "sha256": "399da46563db2d2e877f7c5cc0fd6b32e6dee6c43fb4f3353216d95c7c1b65dd"
+    },
+    "univariate/batch-distillation/train-00000.parquet": {
+      "rows": 49,
+      "sha256": "3042adc5826e8ab7f193f83e34e1e414bff5f4eac20b4239a5a0a7842dd9febe"
+    },
+    "univariate/borealis/train-00000.parquet": {
+      "rows": 11,
+      "sha256": "3fc0a2f97af5ac09a52c74f12253eeb2e24e641e665e9794c621417fefc53d79"
+    },
+    "univariate/camels-de/train-00000.parquet": {
+      "rows": 1908,
+      "sha256": "c97486915c2e00ac4fbf81a13af43b455bc595a5c31f6b83c888e63a42a96ac1"
+    },
+    "univariate/cesnet/train-00000.parquet": {
+      "rows": 7526,
+      "sha256": "d44699f73876c8f603521846777d0627d1e415b22181699f1c96485226e55e95"
+    },
+    "univariate/eia930/train-00000.parquet": {
+      "rows": 180,
+      "sha256": "e93c5c769f68b887d192e6d09417b79d7b960d2f145a8e7d41943c3e05e84c0d"
+    },
+    "univariate/factorynet-cnc/train-00000.parquet": {
+      "rows": 14,
+      "sha256": "41f6c85eaec423dabe61b49498f520ffa8090dd985441b38b6853c16770ee401"
+    },
+    "univariate/freshretailnet/train-00000.parquet": {
+      "rows": 39692,
+      "sha256": "d401eb5f3b6b19c3ddb3e6b71eb6128937e2c3aeb5948e80d90cb744f3b679d6"
+    },
+    "univariate/london-smart-meters/train-00000.parquet": {
+      "rows": 14385,
+      "sha256": "0a9fb515ced30dd72ae1576e0931e0ed3a92b65c73b3dac52710bda3b4c422b2"
+    },
+    "univariate/metro-traffic/train-00000.parquet": {
+      "rows": 5,
+      "sha256": "46c0845b098b8aa4073ed9b287e4d0d64e4ad848d5c7bd197ac667f23b2f0901"
+    },
+    "univariate/national-illness/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "b70b12efb296808b5a5da3fdcea0410e20481ddc43d36bb894a6c385b3f12845"
+    },
+    "univariate/pedestrian-counts/train-00000.parquet": {
+      "rows": 226,
+      "sha256": "4f28e72e6fb825bd8d99153ac7daed3abe86c73511ffddf572527597d78386c8"
+    },
+    "univariate/pems-bay/train-00000.parquet": {
+      "rows": 1974,
+      "sha256": "828db5caa46127d2ed654e812dd08c64b39d9b788539747e19bc81c9613e2e93"
+    },
+    "univariate/pems-districts/train-00000.parquet": {
+      "rows": 3082,
+      "sha256": "d43e3e352659933cd62eab46e24668ac6dfea28340c6b19504c38c09aac42c4c"
+    },
+    "univariate/project-tycho/train-00000.parquet": {
+      "rows": 713,
+      "sha256": "ad83134f57b9ad32ed7dddec63e4704ee1f246a2e66d22e30347854c1c4e3c7d"
+    },
+    "univariate/residential-pv-power/train-00000.parquet": {
+      "rows": 6701,
+      "sha256": "8097d16b542805ab3017dad2e6068d5c7c55cd4f8921843fea2bb3765bb96c9c"
+    },
+    "univariate/smart/train-00000.parquet": {
+      "rows": 7,
+      "sha256": "4b0fca0b3222c02b85bf0a185083f3a702a8df75a5901f1df47ab98bc56ecc80"
+    },
+    "univariate/subseasonal-precip/train-00000.parquet": {
+      "rows": 1074,
+      "sha256": "0c29c87be734624c350673ae978d80e24404108bfdeee8beceff193bbffd3d77"
+    },
+    "univariate/subseasonal/train-00000.parquet": {
+      "rows": 1142,
+      "sha256": "f8b023ba281fdca0469fae3e0ae3c49654de540561b31734cbb0c70d26060604"
+    },
+    "univariate/telecomts-real/train-00000.parquet": {
+      "rows": 117,
+      "sha256": "7a3b0ef3bf0bd2c345732be2b49c66f5c9c9c9c1fd3c46b822ef4217e5d7c988"
+    },
+    "univariate/uci-appliances/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "b4854872bc91f41678c43a6758303aa6b1fc985a8323d38baf7119d43b6027ce"
+    },
+    "univariate/uci-gas-10hz/train-00000.parquet": {
+      "rows": 12,
+      "sha256": "c2ba01724a9215786db231371ce154dabaf1c8f86ae772492293280b28ec109d"
+    },
+    "univariate/uci-hydraulics-100hz/train-00000.parquet": {
+      "rows": 1984,
+      "sha256": "e4f97419555f6b6380c052f01956f57de3b07f469d598dcbdb0b03023d57ff2d"
+    },
+    "univariate/uci-tetouan/train-00000.parquet": {
+      "rows": 1,
+      "sha256": "0511bf2ddd6228fba519e8281606ec16f4c2cc8474ca29c986ce2e59ebb1aba1"
+    },
+    "univariate/umass-sundance/train-00000.parquet": {
+      "rows": 35,
+      "sha256": "c4c30c06f3fe0b17777632778f3d72b6af52be61d1743051bd0dff55af5193d5"
+    },
+    "univariate/ushcn-daily/train-00000.parquet": {
+      "rows": 3100,
+      "sha256": "4b0bc76cd4780a1a2d9859144514e1dfd47e72a2392ebb9ae687ad38bcd4b8f1"
+    },
+    "univariate/wiki-daily-100k/train-00000.parquet": {
+      "rows": 50000,
+      "sha256": "0bb868fcf16dd0023eb47c5665230a984e0407765241bfd765af133ce50952dd"
+    },
+    "univariate/wiki-daily-100k/train-00001.parquet": {
+      "rows": 29967,
+      "sha256": "3eeb767b398ffc3fa4e258b1a68e76711182d180b5f91959c309d41a5336ccec"
+    },
+    "univariate/wind-farms/train-00000.parquet": {
+      "rows": 5057,
+      "sha256": "8ccfaa39f6bc93c90e0d1bf632911ae3488efcfc6119fdea979913b1e500d18a"
+    },
+    "univariate/wind-power/train-00000.parquet": {
+      "rows": 582,
+      "sha256": "bb5ce82f174d04672c91f387fddf61c600ca336960bc824b898e007abb17cbf3"
+    }
+  },
+  "simons_revision": "19da009c79f88b5e5bc92f8efd34e55f276e007d",
+  "uci_sha256": {
+    "322": "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7",
+    "374": "2fccf354445d886e7917620b0195db1f3e3e34d5a067a93b844694a4c561255a",
+    "447": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+    "849": "3c4bf684161180937043a9fb65701a83d44b740b0d42f0492b6e7aec57ddbbfe"
+  }
+}
