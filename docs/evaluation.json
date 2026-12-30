@@ -1,0 +1,74 @@
+{
+  "name": "BrightWise-100M",
+  "parameters": 100082976,
+  "smoke": false,
+  "accepted": true,
+  "stages": {
+    "1": {
+      "final_step": 20240,
+      "config_sha256": "0acf831cd8d8c71e7c9fe863a1b0730e40da90b46792058d9a281bc577e06546"
+    },
+    "1-ext": {
+      "final_step": 36000,
+      "config_sha256": "27f0ee401c6c169410513ff953305f0f0122946c431020e3fb3cd839b74522d5"
+    },
+    "2": {
+      "final_step": 6000,
+      "config_sha256": "48505ec87a239feec8538e62fbff1991f8ff9be9ac5fbbd18b5fba4441d0d264"
+    },
+    "3": {
+      "final_step": 55000,
+      "config_sha256": "c7fb3019f2d7138c7bb4b355d4525e3a769690e2ab917d43fd85f9e21896b864"
+    },
+    "4": {
+      "final_step": 55000,
+      "config_sha256": "b7022ca6db6f509bc9e0bc65fad6f4c9675d2abb727e6c4254089c93ab341710"
+    }
+  },
+  "macro_relative_mae": 0.36203359276623115,
+  "datasets": {
+    "374": {
+      "series_windows": 14,
+      "history": 2016,
+      "horizon": 144,
+      "mae": 39.32837301587302,
+      "persistence_mae": 141.26984126984127,
+      "relative_mae": 0.2783918539325843,
+      "coverage_10_90": 0.7956349206349206,
+      "mean_pinball": 16.69587191358025
+    },
+    "849": {
+      "series_windows": 42,
+      "history": 2016,
+      "horizon": 144,
+      "mae": 431.07058102239375,
+      "persistence_mae": 4419.110748129547,
+      "relative_mae": 0.09754690606132708,
+      "coverage_10_90": 0.830026455026455,
+      "mean_pinball": 170.01004732861932
+    },
+    "322": {
+      "series_windows": 320,
+      "history": 4096,
+      "horizon": 96,
+      "mae": 12.221341411893567,
+      "persistence_mae": 47.1165466470023,
+      "relative_mae": 0.25938533873154995,
+      "coverage_10_90": 0.8060221354166667,
+      "mean_pinball": 5.0595944461764555
+    },
+    "447": {
+      "series_windows": 1547,
+      "history": 4096,
+      "horizon": 128,
+      "mae": 0.23648599098763431,
+      "persistence_mae": 0.29094857562143106,
+      "relative_mae": 0.8128102723394633,
+      "coverage_10_90": 0.8301551389786684,
+      "mean_pinball": 0.09393060202358154
+    }
+  },
+  "corpus_sha256": "73f11110004f744f389914257a6aec02edbadd187004111f725be000d3513937",
+  "weights_sha256": "071272b6cbc069521d8d9500b5fb32e37e71f0f1b90163c972e8b91261a631cb",
+  "config_sha256": "e61706578ba374ddeb8093b8ca70c8f52d7f4c57ecb17e0bb1796d74a43c952c"
+}
