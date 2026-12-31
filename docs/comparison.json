@@ -1,0 +1,226 @@
+{
+  "models": {
+    "BrightWise-100M": {
+      "parameters": 100082976,
+      "weights_sha256": "071272b6cbc069521d8d9500b5fb32e37e71f0f1b90163c972e8b91261a631cb",
+      "config_sha256": "e61706578ba374ddeb8093b8ca70c8f52d7f4c57ecb17e0bb1796d74a43c952c",
+      "datasets": {
+        "374": {
+          "series_windows": 14,
+          "history": 2016,
+          "horizon": 144,
+          "mae": 39.32837301587302,
+          "persistence_mae": 141.26984126984127,
+          "relative_mae": 0.2783918539325843,
+          "coverage_10_90": 0.7956349206349206,
+          "mean_pinball": 16.69587191358025
+        },
+        "849": {
+          "series_windows": 42,
+          "history": 2016,
+          "horizon": 144,
+          "mae": 431.07058102239375,
+          "persistence_mae": 4419.110748129547,
+          "relative_mae": 0.09754690606132708,
+          "coverage_10_90": 0.830026455026455,
+          "mean_pinball": 170.01004732861932
+        },
+        "322": {
+          "series_windows": 320,
+          "history": 4096,
+          "horizon": 96,
+          "mae": 12.221341411893567,
+          "persistence_mae": 47.1165466470023,
+          "relative_mae": 0.25938533873154995,
+          "coverage_10_90": 0.8060221354166667,
+          "mean_pinball": 5.0595944461764555
+        },
+        "447": {
+          "series_windows": 1547,
+          "history": 4096,
+          "horizon": 128,
+          "mae": 0.23648599098763431,
+          "persistence_mae": 0.29094857562143106,
+          "relative_mae": 0.8128102723394633,
+          "coverage_10_90": 0.8301551389786684,
+          "mean_pinball": 0.09393060202358154
+        },
+        "ETTh1": {
+          "series_windows": 210,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.4282525606990222,
+          "persistence_mae": 2.222106008904262,
+          "relative_mae": 0.642747265421106,
+          "coverage_10_90": 0.8151289682539683,
+          "mean_pinball": 0.5468308145507601
+        },
+        "ETTh2": {
+          "series_windows": 210,
+          "history": 512,
+          "horizon": 96,
+          "mae": 2.4061484087638076,
+          "persistence_mae": 3.1847691007431536,
+          "relative_mae": 0.7555173805857204,
+          "coverage_10_90": 0.788343253968254,
+          "mean_pinball": 0.9754591846360066
+        },
+        "ETTm1": {
+          "series_windows": 840,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.1685798921028003,
+          "persistence_mae": 2.151415384684815,
+          "relative_mae": 0.5431679537208471,
+          "coverage_10_90": 0.8037946428571429,
+          "mean_pinball": 0.45984220672606346
+        },
+        "ETTm2": {
+          "series_windows": 840,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.8357688826408256,
+          "persistence_mae": 2.473942571562079,
+          "relative_mae": 0.7420418338497233,
+          "coverage_10_90": 0.782514880952381,
+          "mean_pinball": 0.7466932139658058
+        }
+      },
+      "median_ms_16x4096_to_96": 26.188186020590365
+    },
+    "Simons-297M": {
+      "parameters": 297230368,
+      "weights_sha256": "719cd65ac2ac9d83588552e801aadb1043cbf967c7b545caae49e2dc0d05751d",
+      "config_sha256": "04e5edd8d39566038da8151313dfa451de1e5c172a8bc645e9c231c111919593",
+      "datasets": {
+        "374": {
+          "series_windows": 14,
+          "history": 2016,
+          "horizon": 144,
+          "mae": 38.93154761904762,
+          "persistence_mae": 141.26984126984127,
+          "relative_mae": 0.27558286516853936,
+          "coverage_10_90": 0.8025793650793651,
+          "mean_pinball": 16.72017195767196
+        },
+        "849": {
+          "series_windows": 42,
+          "history": 2016,
+          "horizon": 144,
+          "mae": 417.23172869001115,
+          "persistence_mae": 4419.110748129547,
+          "relative_mae": 0.09441531395577958,
+          "coverage_10_90": 0.8741732804232805,
+          "mean_pinball": 165.89878268054062
+        },
+        "322": {
+          "series_windows": 320,
+          "history": 4096,
+          "horizon": 96,
+          "mae": 13.783375027403235,
+          "persistence_mae": 47.1165466470023,
+          "relative_mae": 0.2925378876059919,
+          "coverage_10_90": 0.80732421875,
+          "mean_pinball": 5.853512862911965
+        },
+        "447": {
+          "series_windows": 1547,
+          "history": 4096,
+          "horizon": 128,
+          "mae": 0.258062428885706,
+          "persistence_mae": 0.29094857562143106,
+          "relative_mae": 0.886969212117694,
+          "coverage_10_90": 0.8996091224951519,
+          "mean_pinball": 0.1264933528396667
+        },
+        "ETTh1": {
+          "series_windows": 210,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.4310569832987514,
+          "persistence_mae": 2.222106008904262,
+          "relative_mae": 0.644009321591465,
+          "coverage_10_90": 0.8019345238095238,
+          "mean_pinball": 0.5508776583178877
+        },
+        "ETTh2": {
+          "series_windows": 210,
+          "history": 512,
+          "horizon": 96,
+          "mae": 2.4006414370304934,
+          "persistence_mae": 3.1847691007431536,
+          "relative_mae": 0.7537882217176476,
+          "coverage_10_90": 0.7808531746031746,
+          "mean_pinball": 0.9762050826934346
+        },
+        "ETTm1": {
+          "series_windows": 840,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.1708372579232846,
+          "persistence_mae": 2.151415384684815,
+          "relative_mae": 0.5442172005732001,
+          "coverage_10_90": 0.8124875992063492,
+          "mean_pinball": 0.4609010169892554
+        },
+        "ETTm2": {
+          "series_windows": 840,
+          "history": 512,
+          "horizon": 96,
+          "mae": 1.7819035702678494,
+          "persistence_mae": 2.473942571562079,
+          "relative_mae": 0.7202687688674732,
+          "coverage_10_90": 0.7955605158730159,
+          "mean_pinball": 0.72331387563782
+        }
+      },
+      "median_ms_16x4096_to_96": 45.806290523614734
+    }
+  },
+  "summary": {
+    "UCI": {
+      "macro_relative_mae": {
+        "BrightWise-100M": 0.36203359276623115,
+        "Simons-297M": 0.3873763197120012
+      },
+      "windows": 1923,
+      "brightwise_change_pct": -6.542146655895575
+    },
+    "ETT": {
+      "macro_relative_mae": {
+        "BrightWise-100M": 0.6708686083943493,
+        "Simons-297M": 0.6655708781874464
+      },
+      "windows": 2100,
+      "brightwise_change_pct": 0.7959678496346045
+    }
+  },
+  "groups": {
+    "UCI": [
+      "374",
+      "849",
+      "322",
+      "447"
+    ],
+    "ETT": [
+      "ETTh1",
+      "ETTh2",
+      "ETTm1",
+      "ETTm2"
+    ]
+  },
+  "reference_repo": "abel-lab/Simons-297M",
+  "reference_revision": "0a888f99c999740f85e6437915b0a5055eb99ed7",
+  "ett_revision": "1d16c8f4f943005d613b5bc962e9eeb06058cf07",
+  "ett_sha256": {
+    "ETTh1": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+    "ETTh2": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+    "ETTm1": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+    "ETTm2": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd"
+  },
+  "corpus_sha256": "73f11110004f744f389914257a6aec02edbadd187004111f725be000d3513937",
+  "device": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.8.0+cu128",
+  "batch_size": 16,
+  "max_original_relative_mae_drift": 0.0
+}

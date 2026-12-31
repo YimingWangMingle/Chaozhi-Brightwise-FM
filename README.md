@@ -4,6 +4,7 @@ BrightWise-100M 是一个用于时间序列概率预测的独立训练项目。�
 
 - [上游版本和许可](UPSTREAM.md) · [训练配置](configs) · [数据来源、处理与署名](docs/sources.md)
 - [主语料及协变量清单](simons_files.json) · [新增数据的原始文件校验值](uci_sha256.json) · [验收代码](brightwise/evaluate.py)
+- [Hugging Face 公开模型](https://huggingface.co/Mingle0228/BrightWise-100M) · [与 Simons-297M 的直接对比](docs/comparison.md) · [完整对比结果](docs/comparison.json)
 - 不提交服务器信息、凭据、原始数据、优化器状态和权重。
 
 ## 正式验收结果
@@ -17,21 +18,32 @@ BrightWise-100M 是一个用于时间序列概率预测的独立训练项目。�
 | 气体传感器 | 320 | 12.2213 | 47.1165 | 0.2594 | 80.6% |
 | 液压设备 | 1,547 | 0.2365 | 0.2909 | 0.8128 | 83.0% |
 
-四项相对 MAE 都小于 1，等权平均比参照方法低约 63.8%。这是同一设备或数据源后续时段的内部验收，未与 Simons-297M 直接对比。家庭电器仅有 14 个窗口，样本有限。[正式验收报告](docs/evaluation.json) 包含原始指标、训练配置和文件校验值。
+四项相对 MAE 都小于 1，等权平均比重复末值的参照方法低约 63.8%。这是同一设备或数据源后续时段的内部验收。家庭电器仅有 14 个窗口，样本有限。[正式验收报告](docs/evaluation.json) 包含原始指标、训练配置和文件校验值。
+
+## 与 Simons-297M 直接对比
+
+两个模型在同一张 A100 上对相同窗口进行预测，按数据集等权计算平均相对 MAE，数值越低越好。
+
+| 测试 | BrightWise-100M | Simons-297M | BrightWise 相对变化 |
+|---|---:|---:|---:|
+| UCI 同源留出，1,923 个窗口 | 0.3620 | 0.3874 | 降低 6.54% |
+| ETT 外部对照，2,100 个窗口 | 0.6709 | 0.6656 | 增加 0.80% |
+
+这次比较使用公开权重，无额外微调。两个模型在每组里各有两项误差较低。ETT 没有列入本项目的训练语料，测试只涉及两台变压器。详见[评测方法、每项成绩与复现步骤](docs/comparison.md)。
 
 ## 快速预测
 
-在本仓库根目录执行下列命令。只做推理时，CPU 也可以运行。将正式模型的 `config.json` 和 `model.safetensors` 放入 `artifacts/BrightWise-100M/`，或者用 `--model` 指定本地模型目录或 Hugging Face 仓库标识。
+在本仓库根目录执行下列命令。只做推理时，CPU 也可以运行。首次执行会从公开仓库下载模型。离线使用时，将 `--model` 的参数换成包含 `config.json` 和 `model.safetensors` 的本地目录。
 
 ```bash
 python -m pip install torch==2.8.0 numpy==2.2.6 safetensors==0.6.2 huggingface-hub==0.36.2
-python predict.py --horizon 96 > forecast.csv
+python predict.py --model Mingle0228/BrightWise-100M --horizon 96 > forecast.csv
 ```
 
 第一条预测命令使用内置周期序列演示。换成自己的数据时，CSV 首行为列名，其余行按时间从早到晚排列，每行间隔应相同。用 `--column` 选择需要预测的数值列。空白值作为缺失观测，模型最多读取最近 32,768 步。
 
 ```bash
-python predict.py --csv history.csv --column value --horizon 24 > forecast.csv
+python predict.py --model Mingle0228/BrightWise-100M --csv history.csv --column value --horizon 24 > forecast.csv
 ```
 
 如果原始数据每小时记录一次，24 步就是未来 24 小时。输出的 `step` 从 1 开始，`p50` 是预测中位数，`p10` 和 `p90` 是两侧的分位数。它们给出模型估计的区间，实际覆盖率随数据而变。

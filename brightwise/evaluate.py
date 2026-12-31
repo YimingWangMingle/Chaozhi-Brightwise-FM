@@ -39,11 +39,16 @@ def windows(k, smoke=False):
                 return
 
 
-@torch.inference_mode()
 def measure(model, k, smoke=False):
-    _, length, h = TASKS[k]
     history, labels = zip(*windows(k, smoke))
-    x, y = np.vstack(history), np.vstack(labels)
+    return score_windows(model, np.vstack(history), np.vstack(labels))
+
+
+@torch.inference_mode()
+def score_windows(model, x, y):
+    """Score paired univariate histories and futures using the original acceptance protocol."""
+    check(x.ndim == y.ndim == 2 and len(x) == len(y) > 0, "Invalid paired window shape")
+    length, h = x.shape[1], y.shape[1]
     preds = []
     for start in range(0, len(x), 16):
         part = torch.tensor(x[start:start+16])
